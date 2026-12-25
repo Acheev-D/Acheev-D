@@ -184,10 +184,12 @@ def build_manifesto():
 
 def build_work_rows():
     rows = [
-        ("work-01.svg", "01", "wasm-vector-lite", "Zero-dependency WebAssembly vector database with 1-bit binary quantization for browser RAG.", "WASM · JS"),
-        ("work-02.svg", "02", "kinetix-ui", "95-byte gzipped WebAssembly spring physics engine compiled from a custom DSL.", "WASM · PHYSICS"),
-        ("work-03.svg", "03", "MedFinder", "Real-time last-mile medicine availability network with 60-second pharmacy verification.", "TS · REACT"),
-        ("work-04.svg", "04", "offer-lens", "Founder-first AI agent for auditing investor term sheets with two human checkpoints.", "AI AGENTS · TS"),
+        ("work-01.svg", "01", "responda-demo", "AI-assisted healthcare coordination MVP with FastAPI, DenseNet-121, and React.", "FASTAPI · REACT"),
+        ("work-02.svg", "02", "bureau-99", "Interactive browser game built in HTML/JS and deployed live on Vercel.", "HTML · GAME · LIVE"),
+        ("work-03.svg", "03", "wasm-vector-lite", "Zero-dependency WebAssembly vector database with 1-bit binary quantization for browser RAG.", "WASM · JS"),
+        ("work-04.svg", "04", "kinetix-ui", "95-byte gzipped WebAssembly spring physics engine compiled from a custom DSL.", "WASM · PHYSICS"),
+        ("work-05.svg", "05", "MedFinder", "Real-time last-mile medicine availability network with 60-second pharmacy verification.", "TS · REACT"),
+        ("work-06.svg", "06", "offer-lens", "Founder-first AI agent for auditing investor term sheets with two human checkpoints.", "AI AGENTS · TS"),
     ]
     for fn, num, title, desc, meta in rows:
         svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 76" width="100%" role="img" aria-label="{title}">
@@ -266,6 +268,8 @@ def main():
         "work-02.svg",
         "work-03.svg",
         "work-04.svg",
+        "work-05.svg",
+        "work-06.svg",
         "telemetry.svg",
         "footer.svg",
     }
