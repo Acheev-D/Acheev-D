@@ -11,10 +11,12 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/Acheev-D/wasm-vector-lite"><img src="./assets/work-01.svg" width="100%" alt="wasm-vector-lite" /></a>
-  <a href="https://github.com/Acheev-D/kinetix-ui"><img src="./assets/work-02.svg" width="100%" alt="kinetix-ui" /></a>
-  <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/work-03.svg" width="100%" alt="MedFinder" /></a>
-  <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/work-04.svg" width="100%" alt="offer-lens" /></a>
+  <a href="https://github.com/Acheev-D/responda-demo"><img src="./assets/work-01.svg?v=3" width="100%" alt="responda-demo" /></a>
+  <a href="https://bureau-99.vercel.app"><img src="./assets/work-02.svg?v=3" width="100%" alt="bureau-99" /></a>
+  <a href="https://github.com/Acheev-D/wasm-vector-lite"><img src="./assets/work-03.svg?v=3" width="100%" alt="wasm-vector-lite" /></a>
+  <a href="https://github.com/Acheev-D/kinetix-ui"><img src="./assets/work-04.svg?v=3" width="100%" alt="kinetix-ui" /></a>
+  <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/work-05.svg?v=3" width="100%" alt="MedFinder" /></a>
+  <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/work-06.svg?v=3" width="100%" alt="offer-lens" /></a>
 </div>
 
 <br/>
