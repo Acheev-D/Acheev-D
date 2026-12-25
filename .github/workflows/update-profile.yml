@@ -22,9 +22,17 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: "3.11"
+      - name: Capture live site previews
+        run: |
+          mkdir -p /tmp/previews
+          curl -sL --max-time 25 https://responda-demo.onrender.com -o /dev/null || true
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=6000 --screenshot=/tmp/previews/bureau99.png https://bureau-99.vercel.app || true
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=8000 --screenshot=/tmp/previews/responda.png https://responda-demo.onrender.com || true
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=6000 --screenshot=/tmp/previews/gst.png https://gst-copilot-pearl.vercel.app || true
       - name: Generate bespoke animated SVGs & live telemetry
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PREVIEWS_DIR: /tmp/previews
         run: python3 build_profile.py
       - name: Commit updated assets
         run: |
