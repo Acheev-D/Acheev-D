@@ -359,7 +359,7 @@ def build_telemetry(m):
         color = LANG_COLORS.get(lang, "#94A3B8")
         segments.append(f'<rect x="{cur_x}" y="156" width="{w - 4}" height="10" rx="5" fill="{color}" opacity="0.92"/>')
         lx = 40 + idx * 195
-       safe_lang = html.escape(str(lang), quote=True)
+        safe_lang = html.escape(str(lang), quote=True)
         legend.append(f'<circle cx="{lx + 6}" cy="188" r="4.5" fill="{color}"/><text x="{lx + 18}" y="192" fill="#CBD5E1" font-size="12" class="mono">{safe_lang} {pct}%</text>')
         cur_x += w
     safe_repo = html.escape(str(m["latest_repo"]), quote=True)
