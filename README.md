@@ -1,24 +1,26 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Acheev — AI & Systems Builder" />
+  <img src="./assets/hero.svg" width="100%" alt="Acheev — Monograph" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://github.com/Acheev-D/wasm-vector-lite"><img src="./assets/card-wasm-vector.svg" width="49%" alt="wasm-vector-lite" /></a>
-  <a href="https://github.com/Acheev-D/kinetix-ui"><img src="./assets/card-kinetix.svg" width="49%" alt="kinetix-ui" /></a>
-  <br/>
-  <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/card-medfinder.svg" width="49%" alt="MedFinder" /></a>
-  <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/card-offer-lens.svg" width="49%" alt="offer-lens" /></a>
-  <br/>
-  <a href="https://github.com/Acheev-D/gst-copilot"><img src="./assets/card-gst-copilot.svg" width="49%" alt="gst-copilot" /></a>
-  <a href="https://github.com/Acheev-D/gridpulse-delhi"><img src="./assets/card-gridpulse.svg" width="49%" alt="gridpulse-delhi" /></a>
+  <img src="./assets/manifesto.svg" width="100%" alt="What I Think About" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="Live Engineering Telemetry" />
+  <a href="https://github.com/Acheev-D/wasm-vector-lite"><img src="./assets/work-01.svg" width="100%" alt="wasm-vector-lite" /></a>
+  <a href="https://github.com/Acheev-D/kinetix-ui"><img src="./assets/work-02.svg" width="100%" alt="kinetix-ui" /></a>
+  <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/work-03.svg" width="100%" alt="MedFinder" /></a>
+  <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/work-04.svg" width="100%" alt="offer-lens" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="Live Pulse" />
 </div>
 
 <br/>
