@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Acheev — Monograph" />
+  <img src="./assets/hero.svg?v=2" width="100%" alt="Acheev — Monograph" />
 </div>
 
 <br/>
@@ -20,13 +20,13 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="Live Pulse" />
+  <img src="./assets/telemetry.svg?v=2" width="100%" alt="Live Pulse" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://x.com/Acheev_D">
-    <img src="./assets/footer.svg" width="100%" alt="@Acheev_D" />
+    <img src="./assets/footer.svg?v=2" width="100%" alt="@Acheev_D" />
   </a>
 </div>
