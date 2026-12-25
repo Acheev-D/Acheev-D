@@ -5,6 +5,14 @@
 <br/>
 
 <div align="center">
+  <a href="https://bureau-99.vercel.app"><img src="./assets/preview-bureau99.svg" width="32.5%" alt="Play bureau-99 Live" /></a>
+  <a href="https://responda-demo.onrender.com"><img src="./assets/preview-responda.svg" width="32.5%" alt="Open responda-demo Live" /></a>
+  <a href="https://gst-copilot-pearl.vercel.app"><img src="./assets/preview-gst.svg" width="32.5%" alt="Open gst-copilot Live" /></a>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="./assets/manifesto.svg" width="100%" alt="What I Think About" />
 </div>
 
