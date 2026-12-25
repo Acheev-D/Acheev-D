@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds an editorial, minimalist animated SVG profile and live telemetry for Acheev-D."""
+import base64
 import html
 import json
 import os
@@ -8,6 +9,7 @@ from datetime import datetime, timezone
 
 USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "Acheev-D")
 OUT_ASSETS = os.environ.get("ASSETS_DIR", "assets")
+PREVIEWS_DIR = os.environ.get("PREVIEWS_DIR", "/tmp/previews")
 SVG_NS = "http://" + "www.w3.org/2000/svg"
 
 FONT_SERIF = "Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif"
@@ -141,6 +143,78 @@ def build_hero():
     write_svg("hero.svg", svg)
 
 
+def build_preview_cards():
+    cards = [
+        ("preview-bureau99.svg", "bureau99.png", "bureau-99", "PLAY LIVE", "LAUNCH GAME ↗", "heartbeat"),
+        ("preview-responda.svg", "responda.png", "responda-demo", "LIVE DEMO", "OPEN APP ↗", "floatA"),
+        ("preview-gst.svg", "gst.png", "gst-copilot", "LIVE APP", "OPEN APP ↗", "floatB"),
+    ]
+    for out_name, png_name, title, badge, cta, anim in cards:
+        png_path = os.path.join(PREVIEWS_DIR, png_name)
+        if os.path.isfile(png_path) and os.path.getsize(png_path) > 1000:
+            with open(png_path, "rb") as f:
+                b64 = base64.b64encode(f.read()).decode("ascii")
+            screen_el = f'<image href="data:image/png;base64,{b64}" x="18" y="48" width="352" height="202" preserveAspectRatio="xMidYMid slice" clip-path="url(#sc)"/>'
+        else:
+            screen_el = f'<text x="194" y="154" text-anchor="middle" fill="{TEXT_MUTED}" font-size="12" class="mono">LIVE PREVIEW · {html.escape(title)}</text>'
+
+        if anim == "heartbeat":
+            anim_css = """
+    .motion { transform-box: fill-box; transform-origin: center; animation: heartbeat 2.8s ease-in-out infinite; }
+    .dotBeat { animation: dotPulse 2.8s ease-in-out infinite; }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1) translateY(0px); }
+      14% { transform: scale(1.018) translateY(-3px); }
+      26% { transform: scale(1) translateY(0px); }
+      38% { transform: scale(1.012) translateY(-2px); }
+      52% { transform: scale(1) translateY(0px); }
+    }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.4; } 14%, 38% { opacity: 1; } 26%, 52% { opacity: 0.4; } }"""
+            dot_color = ACCENT
+        elif anim == "floatA":
+            anim_css = """
+    .motion { animation: floatA 5.4s ease-in-out infinite; }
+    .dotBeat { animation: dotPulse 3.6s ease-in-out infinite; }
+    @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }"""
+            dot_color = ACCENT_SOFT
+        else:
+            anim_css = """
+    .motion { animation: floatB 6.2s ease-in-out infinite 0.9s; }
+    .dotBeat { animation: dotPulse 4s ease-in-out infinite; }
+    @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }"""
+            dot_color = ACCENT_SOFT
+
+        svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 388 308" width="100%" role="img" aria-label="{html.escape(title)} live preview">
+  <defs>
+    <clipPath id="sc"><rect x="18" y="48" width="352" height="202" rx="8"/></clipPath>
+    <clipPath id="cc"><rect x="6" y="10" width="376" height="288" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .serif {{ font-family: {FONT_SERIF}; }}
+    .mono {{ font-family: {FONT_MONO}; }}
+    {anim_css}
+  </style>
+  <g class="motion">
+    <g clip-path="url(#cc)">
+      <rect x="6" y="10" width="376" height="288" rx="14" fill="{SURFACE}"/>
+      <circle cx="24" cy="29" r="3" fill="#3F3F46"/>
+      <circle cx="36" cy="29" r="3" fill="#3F3F46"/>
+      <circle cx="48" cy="29" r="3" fill="#3F3F46"/>
+      <circle cx="288" cy="29" r="3.2" fill="{dot_color}" class="dotBeat"/>
+      <text x="298" y="33" fill="{dot_color}" font-size="9.5" class="mono" letter-spacing="1.2">{badge}</text>
+      <rect x="18" y="48" width="352" height="202" rx="8" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
+      {screen_el}
+      <text x="20" y="279" fill="{TEXT_MAIN}" font-size="17" class="serif">{html.escape(title)}</text>
+      <text x="368" y="279" text-anchor="end" fill="{TEXT_BODY}" font-size="10.5" class="mono" letter-spacing="1">{cta}</text>
+    </g>
+    <rect x="6.5" y="10.5" width="375" height="287" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
+  </g>
+</svg>'''
+        write_svg(out_name, svg)
+
+
 def build_manifesto():
     svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 246" width="100%" role="img" aria-label="Focus and Philosophy">
   <defs><clipPath id="mclip"><rect width="1200" height="246" rx="14"/></clipPath></defs>
@@ -263,6 +337,9 @@ def build_footer():
 def main():
     keep = {
         "hero.svg",
+        "preview-bureau99.svg",
+        "preview-responda.svg",
+        "preview-gst.svg",
         "manifesto.svg",
         "work-01.svg",
         "work-02.svg",
@@ -275,6 +352,7 @@ def main():
     }
     cleanup_old_assets(keep)
     build_hero()
+    build_preview_cards()
     build_manifesto()
     build_work_rows()
     build_telemetry(fetch_metrics())
