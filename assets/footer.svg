@@ -1,21 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="100%" role="img" aria-label="Acheev Footer">
-  <defs>
-    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050814"/>
-      <stop offset="50%" stop-color="#0B1224"/>
-      <stop offset="100%" stop-color="#050814"/>
-    </linearGradient>
-    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="84" rx="16" fill="url(#fbg)" stroke="#1E293B" stroke-width="1"/>
-  <path d="M 0 22 Q 300 4 600 22 T 1200 22" fill="none" stroke="url(#fline)" stroke-width="1.6">
-    <animate attributeName="d" values="M 0 22 Q 300 4 600 22 T 1200 22;M 0 22 Q 300 40 600 22 T 1200 22;M 0 22 Q 300 4 600 22 T 1200 22" dur="6s" repeatCount="indefinite"/>
-  </path>
-  <text x="600" y="54" text-anchor="middle" fill="#94A3B8" font-size="12" font-family="'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" letter-spacing="2">
-    @ACHEEV_D  //  HANDCRAFTED ANIMATED SVG + LIVE GITHUB ACTIONS TELEMETRY
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="100%" role="img" aria-label="Connect with Acheev">
+  <style>.mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }</style>
+  <rect width="1200" height="64" rx="12" fill="#0E0E10" stroke="#242429" stroke-width="1"/>
+  <text x="64" y="37" fill="#686873" font-size="11.5" class="mono" letter-spacing="1.4">X / TWITTER — @ACHEEV_D</text>
+  <text x="1136" y="37" text-anchor="end" fill="#A8A8B3" font-size="11.5" class="mono" letter-spacing="1.4">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
 </svg>
