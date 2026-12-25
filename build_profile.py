@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import html
 import json
 import os
 import subprocess
@@ -358,8 +359,10 @@ def build_telemetry(m):
         color = LANG_COLORS.get(lang, "#94A3B8")
         segments.append(f'<rect x="{cur_x}" y="156" width="{w - 4}" height="10" rx="5" fill="{color}" opacity="0.92"/>')
         lx = 40 + idx * 195
-        legend.append(f'<circle cx="{lx + 6}" cy="188" r="4.5" fill="{color}"/><text x="{lx + 18}" y="192" fill="#CBD5E1" font-size="12" class="mono">{lang} {pct}%</text>')
+       safe_lang = html.escape(str(lang), quote=True)
+        legend.append(f'<circle cx="{lx + 6}" cy="188" r="4.5" fill="{color}"/><text x="{lx + 18}" y="192" fill="#CBD5E1" font-size="12" class="mono">{safe_lang} {pct}%</text>')
         cur_x += w
+    safe_repo = html.escape(str(m["latest_repo"]), quote=True)
 
     svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 224" width="100%" role="img" aria-label="Live Engineering Telemetry">
   <defs>
@@ -396,7 +399,7 @@ def build_telemetry(m):
     <text x="590" y="56" fill="#818CF8" font-size="28" class="h">{m["followers"]}</text>
     <rect x="858" y="0" width="262" height="74" rx="12" fill="#0A1122" stroke="#34D399" stroke-opacity="0.35"/>
     <text x="876" y="25" fill="#64748B" font-size="10" class="mono" letter-spacing="1.2">LATEST ACTIVE BUILD</text>
-    <text x="876" y="54" fill="#34D399" font-size="20" class="mono" font-weight="700">{m["latest_repo"]}</text>
+    <text x="876" y="54" fill="#34D399" font-size="20" class="mono" font-weight="700">{safe_repo}</text>
   </g>
   {"".join(segments)}
   {"".join(legend)}
