@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 218" width="100%" role="img" aria-label="offer-lens">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0E172B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#F472B6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="85%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="580" height="218" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .h { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; }
+    .p { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 400; }
+    .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="218" fill="url(#bg)"/>
+    <rect width="580" height="218" fill="url(#spot)"/>
+    <rect x="28" y="24" width="148" height="24" rx="12" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/>
+    <circle cx="40" cy="36" r="3" fill="#FBBF24" class="pulse"/>
+    <text x="50" y="40" fill="#FBBF24" font-size="10.5" class="mono" font-weight="600" letter-spacing="0.8">FOUNDER AI AGENT</text>
+    <text x="28" y="84" fill="#F8FAFC" font-size="24" class="h">offer-lens</text>
+    <text x="28" y="114" fill="#CBD5E1" font-size="13.5" class="p">AI agent helping founders decode investor</text>
+    <text x="28" y="134" fill="#94A3B8" font-size="13.5" class="p">term sheets with 2 human checkpoints.</text>
+    <rect x="28" y="172" width="94" height="24" rx="7" fill="#111C33" stroke="#FBBF24" stroke-opacity="0.28"/><text x="75.0" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">TypeScript</text>
+    <rect x="130.0" y="172" width="87" height="24" rx="7" fill="#111C33" stroke="#FBBF24" stroke-opacity="0.28"/><text x="173.3" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">AI Agents</text>
+    <rect x="224.60000000000002" y="172" width="64" height="24" rx="7" fill="#111C33" stroke="#FBBF24" stroke-opacity="0.28"/><text x="256.8" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">Vercel</text>
+    <g transform="translate(388, 28)">
+      <rect x="0" y="0" width="164" height="162" rx="14" fill="#060A14" fill-opacity="0.8" stroke="#334155" stroke-opacity="0.45"/>
+      <text x="16" y="26" fill="#64748B" font-size="9" class="mono">CHECKPOINT PIPELINE</text>
+      <path id="pipe" d="M 32 86 L 132 86" stroke="#334155" stroke-width="2.5"/>
+      <circle cx="32" cy="86" r="11" fill="#0F172A" stroke="#FBBF24" stroke-width="2"/>
+      <circle cx="82" cy="86" r="11" fill="#0F172A" stroke="#F472B6" stroke-width="2"/>
+      <circle cx="132" cy="86" r="11" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+      <circle r="4.5" fill="#FBBF24" filter="url(#glow)"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#pipe"/></animateMotion></circle>
+      <text x="32" y="114" text-anchor="middle" fill="#94A3B8" font-size="8.5" class="mono">SCAN</text>
+      <text x="82" y="114" text-anchor="middle" fill="#94A3B8" font-size="8.5" class="mono">MATH</text>
+      <text x="132" y="114" text-anchor="middle" fill="#34D399" font-size="8.5" class="mono">SIGN</text>
+      <text x="16" y="146" fill="#94A3B8" font-size="9.5" class="mono">TEAM PRAVAK · 2026</text>
+    </g>
+    <rect x="1" y="1" width="578" height="216" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  </g>
+</svg>

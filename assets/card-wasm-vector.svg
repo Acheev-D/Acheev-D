@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 218" width="100%" role="img" aria-label="wasm-vector-lite">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0E172B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="85%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="580" height="218" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .h { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; }
+    .p { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 400; }
+    .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="218" fill="url(#bg)"/>
+    <rect width="580" height="218" fill="url(#spot)"/>
+    <rect x="28" y="24" width="132" height="24" rx="12" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <circle cx="40" cy="36" r="3" fill="#38BDF8" class="pulse"/>
+    <text x="50" y="40" fill="#38BDF8" font-size="10.5" class="mono" font-weight="600" letter-spacing="0.8">1-BIT WASM RAG</text>
+    <text x="28" y="84" fill="#F8FAFC" font-size="24" class="h">wasm-vector-lite</text>
+    <text x="28" y="114" fill="#CBD5E1" font-size="13.5" class="p">Zero-dependency multi-threaded WebAssembly</text>
+    <text x="28" y="134" fill="#94A3B8" font-size="13.5" class="p">vector DB with 1-bit binary quantization.</text>
+    <rect x="28" y="172" width="101" height="24" rx="7" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.28"/><text x="78.7" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">WebAssembly</text>
+    <rect x="137.4" y="172" width="94" height="24" rx="7" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.28"/><text x="184.4" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">JavaScript</text>
+    <rect x="239.4" y="172" width="56" height="24" rx="7" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.28"/><text x="267.4" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">RAG</text>
+    <g transform="translate(388, 28)">
+      <rect x="0" y="0" width="164" height="162" rx="14" fill="#060A14" fill-opacity="0.8" stroke="#334155" stroke-opacity="0.45"/>
+      <text x="16" y="26" fill="#64748B" font-size="9" class="mono">POPCNT // HAMMING</text>
+      <text x="16" y="54" fill="#38BDF8" font-size="12" class="mono">10110010 0110<animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" repeatCount="indefinite"/></text>
+      <text x="16" y="76" fill="#818CF8" font-size="12" class="mono">01001101 1001<animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.6s" repeatCount="indefinite"/></text>
+      <text x="16" y="98" fill="#34D399" font-size="12" class="mono">11010110 0011<animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/></text>
+      <rect x="16" y="118" width="132" height="8" rx="4" fill="#1E293B"/>
+      <rect x="16" y="118" width="42" height="8" rx="4" fill="#38BDF8" filter="url(#glow)"><animate attributeName="width" values="24;128;64;132;24" dur="4.2s" repeatCount="indefinite"/></rect>
+      <text x="16" y="146" fill="#94A3B8" font-size="9.5" class="mono">60 FPS · WORKER RAM</text>
+    </g>
+    <rect x="1" y="1" width="578" height="216" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  </g>
+</svg>

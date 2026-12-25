@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 218" width="100%" role="img" aria-label="kinetix-ui">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0E172B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#C084FC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="85%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="580" height="218" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .h { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; }
+    .p { font-family: 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 400; }
+    .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="580" height="218" fill="url(#bg)"/>
+    <rect width="580" height="218" fill="url(#spot)"/>
+    <rect x="28" y="24" width="148" height="24" rx="12" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.45"/>
+    <circle cx="40" cy="36" r="3" fill="#818CF8" class="pulse"/>
+    <text x="50" y="40" fill="#818CF8" font-size="10.5" class="mono" font-weight="600" letter-spacing="0.8">95 BYTES GZIPPED</text>
+    <text x="28" y="84" fill="#F8FAFC" font-size="24" class="h">kinetix-ui</text>
+    <text x="28" y="114" fill="#CBD5E1" font-size="13.5" class="p">Battery-safe WebAssembly spring physics</text>
+    <text x="28" y="134" fill="#94A3B8" font-size="13.5" class="p">engine compiled from a custom raw-hex DSL.</text>
+    <rect x="28" y="172" width="56" height="24" rx="7" fill="#111C33" stroke="#818CF8" stroke-opacity="0.28"/><text x="56.0" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">Wasm</text>
+    <rect x="92" y="172" width="72" height="24" rx="7" fill="#111C33" stroke="#818CF8" stroke-opacity="0.28"/><text x="127.9" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">Physics</text>
+    <rect x="171.8" y="172" width="79" height="24" rx="7" fill="#111C33" stroke="#818CF8" stroke-opacity="0.28"/><text x="211.4" y="188" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">Zero-Dep</text>
+    <g transform="translate(388, 28)">
+      <rect x="0" y="0" width="164" height="162" rx="14" fill="#060A14" fill-opacity="0.8" stroke="#334155" stroke-opacity="0.45"/>
+      <text x="16" y="26" fill="#64748B" font-size="9" class="mono">FPU // SPRING LOOP</text>
+      <line x1="16" y1="88" x2="148" y2="88" stroke="#334155" stroke-dasharray="3 4"/>
+      <path id="springWave" d="M 16 88 C 30 34, 46 142, 62 88 C 76 50, 92 124, 108 88 C 120 68, 134 104, 148 88" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round"/>
+      <circle r="5" fill="#C084FC" filter="url(#glow)"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#springWave"/></animateMotion></circle>
+      <text x="16" y="146" fill="#94A3B8" font-size="9.5" class="mono">48B SHARED MEMORY</text>
+    </g>
+    <rect x="1" y="1" width="578" height="216" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  </g>
+</svg>
