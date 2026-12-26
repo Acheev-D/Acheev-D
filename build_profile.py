@@ -109,7 +109,7 @@ def build_hero():
   </style>
   <g clip-path="url(#hclip)">
     <rect width="1200" height="380" fill="{BG}"/>
-    <text x="56" y="56" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">NO. 01  /  MONOGRAPH</text>
+    <text x="56" y="56" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">PROFILE</text>
     <text x="1144" y="56" text-anchor="end" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.4">CSE CORE · 2025–2029</text>
     <line x1="56" y1="76" x2="1144" y2="76" stroke="{BORDER}" stroke-width="1"/>
     <text x="56" y="160" fill="{TEXT_MAIN}" font-size="64" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
@@ -135,7 +135,6 @@ def build_hero():
       <circle r="3.6" fill="{TEXT_MAIN}">
         <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#harmonic"/></animateMotion>
       </circle>
-      <text x="160" y="232" text-anchor="middle" fill="{TEXT_MUTED}" font-size="14" class="mono" letter-spacing="1.4">HARMONIC · MOTION STUDY</text>
     </g>
     <rect x="0.5" y="0.5" width="1199" height="379" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
   </g>
@@ -145,46 +144,30 @@ def build_hero():
 
 def build_preview_cards():
     cards = [
-        ("preview-bureau99.svg", "bureau99.png", "bureau-99", "PLAY LIVE", "LAUNCH ↗", "heartbeat"),
-        ("preview-responda.svg", "responda.png", "responda-demo", "LIVE DEMO", "OPEN ↗", "floatA"),
-        ("preview-gst.svg", "gst.png", "gst-copilot", "LIVE APP", "OPEN ↗", "floatB"),
+        ("preview-bureau99.svg", "bureau99.png", "bureau-99", "PLAY LIVE", "LAUNCH ↗", "0s"),
+        ("preview-responda.svg", "responda.png", "responda-demo", "LIVE DEMO", "OPEN ↗", "0.7s"),
+        ("preview-gst.svg", "gst.png", "gst-copilot", "LIVE APP", "OPEN ↗", "1.4s"),
     ]
-    for out_name, png_name, title, badge, cta, anim in cards:
+    for out_name, png_name, title, badge, cta, delay in cards:
         png_path = os.path.join(PREVIEWS_DIR, png_name)
         if os.path.isfile(png_path) and os.path.getsize(png_path) > 1000:
             with open(png_path, "rb") as f:
                 b64 = base64.b64encode(f.read()).decode("ascii")
             screen_el = f'<image href="data:image/png;base64,{b64}" x="18" y="54" width="352" height="198" preserveAspectRatio="xMidYMid slice" clip-path="url(#sc)"/>'
         else:
+            existing_path = os.path.join(OUT_ASSETS, out_name)
+            if os.path.isfile(existing_path):
+                with open(existing_path, "r", encoding="utf-8") as ef:
+                    if "data:image/png;base64," in ef.read():
+                        continue
             screen_el = f'<text x="194" y="158" text-anchor="middle" fill="{TEXT_MUTED}" font-size="15" class="mono">LIVE PREVIEW · {html.escape(title)}</text>'
 
-        if anim == "heartbeat":
-            anim_css = """
-    .motion { transform-box: fill-box; transform-origin: center; animation: heartbeat 2.8s ease-in-out infinite; }
-    .dotBeat { animation: dotPulse 2.8s ease-in-out infinite; }
-    @keyframes heartbeat {
-      0%, 100% { transform: scale(1) translateY(0px); }
-      14% { transform: scale(1.018) translateY(-3px); }
-      26% { transform: scale(1) translateY(0px); }
-      38% { transform: scale(1.012) translateY(-2px); }
-      52% { transform: scale(1) translateY(0px); }
-    }
-    @keyframes dotPulse { 0%, 100% { opacity: 0.4; } 14%, 38% { opacity: 1; } 26%, 52% { opacity: 0.4; } }"""
-            dot_color = ACCENT
-        elif anim == "floatA":
-            anim_css = """
-    .motion { animation: floatA 5.4s ease-in-out infinite; }
-    .dotBeat { animation: dotPulse 3.6s ease-in-out infinite; }
-    @keyframes floatA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }"""
-            dot_color = ACCENT_SOFT
-        else:
-            anim_css = """
-    .motion { animation: floatB 6.2s ease-in-out infinite 0.9s; }
-    .dotBeat { animation: dotPulse 4s ease-in-out infinite; }
-    @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }"""
-            dot_color = ACCENT_SOFT
+        anim_css = f"""
+    .motion {{ animation: cardFloat 5.6s ease-in-out infinite {delay}; }}
+    .dotBeat {{ animation: dotPulse 3.6s ease-in-out infinite {delay}; }}
+    @keyframes cardFloat {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-6px); }} }}
+    @keyframes dotPulse {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}"""
+        dot_color = ACCENT if title == "bureau-99" else ACCENT_SOFT
 
         svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 388 318" width="100%" role="img" aria-label="{html.escape(title)} live preview">
   <defs>
@@ -225,7 +208,7 @@ def build_manifesto():
   </style>
   <g clip-path="url(#mclip)">
     <rect width="1200" height="314" fill="{SURFACE}"/>
-    <text x="56" y="48" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">NO. 02  /  WHAT I THINK ABOUT</text>
+    <text x="56" y="48" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">WHAT I FOCUS ON</text>
     <line x1="56" y1="68" x2="1144" y2="68" stroke="{BORDER}" stroke-width="1"/>
     <g transform="translate(56, 110)">
       <text x="0" y="0" fill="{ACCENT}" font-size="16" class="mono" letter-spacing="1.4">01  SYSTEMS</text>
@@ -311,7 +294,7 @@ def build_telemetry(m):
   </style>
   <rect width="1200" height="206" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1"/>
   <circle cx="62" cy="42" r="4.5" fill="{ACCENT}" class="breathe"/>
-  <text x="80" y="48" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">NO. 03  /  LIVE PULSE</text>
+  <text x="80" y="48" fill="{TEXT_MUTED}" font-size="16" class="mono" letter-spacing="1.6">GITHUB ACTIVITY</text>
   <text x="1144" y="48" text-anchor="end" fill="{TEXT_MUTED}" font-size="16" class="mono">SYNCED {safe_date}</text>
   <line x1="56" y1="68" x2="1144" y2="68" stroke="{BORDER}" stroke-width="1"/>
   <text x="56" y="108" fill="{TEXT_MAIN}" font-size="22" class="mono">{m["public_repos"]} <tspan fill="{TEXT_MUTED}" font-size="16.5">REPOS</tspan></text>
@@ -329,7 +312,7 @@ def build_footer():
   <style>.mono {{ font-family: {FONT_MONO}; }}</style>
   <rect width="1200" height="82" rx="12" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
   <text x="56" y="47" fill="{TEXT_MUTED}" font-size="16.5" class="mono" letter-spacing="1.2">X / TWITTER — @ACHEEV_D</text>
-  <text x="1144" y="47" text-anchor="end" fill="{TEXT_BODY}" font-size="16.5" class="mono" letter-spacing="1.2">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
+  <text x="1144" y="47" text-anchor="end" fill="{TEXT_BODY}" font-size="16.5" class="mono" letter-spacing="1.2">HANDCRAFTED. NO THIRD-PARTY WIDGETS ↗</text>
 </svg>'''
     write_svg("footer.svg", svg)
 
