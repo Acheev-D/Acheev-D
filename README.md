@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg?v=6" width="100%" alt="Acheev — Monograph" />
+  <picture><img src="./assets/hero.svg?v=6" width="100%" alt="Acheev — Profile" /></picture>
 </div>
 
 <br/>
@@ -13,7 +13,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/manifesto.svg?v=6" width="100%" alt="What I Think About" />
+  <picture><img src="./assets/manifesto.svg?v=6" width="100%" alt="What I Focus On" /></picture>
 </div>
 
 <br/>
@@ -30,7 +30,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/telemetry.svg?v=6" width="100%" alt="Live Pulse" />
+  <picture><img src="./assets/telemetry.svg?v=6" width="100%" alt="GitHub Activity" /></picture>
 </div>
 
 <br/>
