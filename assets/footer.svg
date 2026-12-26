@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="100%" role="img" aria-label="Connect with Acheev">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 82" width="100%" role="img" aria-label="Connect with Acheev">
   <style>.mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }</style>
-  <rect width="1200" height="72" rx="12" fill="#0E0E10" stroke="#242429" stroke-width="1"/>
-  <text x="64" y="42" fill="#686873" font-size="14.5" class="mono" letter-spacing="1.2">X / TWITTER — @ACHEEV_D</text>
-  <text x="1136" y="42" text-anchor="end" fill="#A8A8B3" font-size="14.5" class="mono" letter-spacing="1.2">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
+  <rect width="1200" height="82" rx="12" fill="#0E0E10" stroke="#27272D" stroke-width="1"/>
+  <text x="56" y="47" fill="#9292A0" font-size="16.5" class="mono" letter-spacing="1.2">X / TWITTER — @ACHEEV_D</text>
+  <text x="1144" y="47" text-anchor="end" fill="#C8C8D2" font-size="16.5" class="mono" letter-spacing="1.2">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
 </svg>

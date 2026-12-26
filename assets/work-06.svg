@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="100%" role="img" aria-label="offer-lens">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="100%" role="img" aria-label="offer-lens">
   <style>
     .serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', sans-serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
   </style>
-  <rect width="1200" height="90" rx="10" fill="#0E0E10" stroke="#242429" stroke-width="1"/>
-  <text x="34" y="51" fill="#E07A5F" font-size="15" class="mono" letter-spacing="1">06</text>
-  <text x="82" y="52" fill="#F4F3EF" font-size="22" class="serif">offer-lens</text>
-  <text x="304" y="51" fill="#A8A8B3" font-size="16.5" class="sans">Founder-first AI agent for auditing investor term sheets with 2 checkpoints.</text>
-  <text x="1126" y="50" text-anchor="end" fill="#686873" font-size="13.5" class="mono" letter-spacing="1">AI AGENTS · TS</text>
-  <text x="1164" y="52" text-anchor="end" fill="#F4F3EF" font-size="19" class="sans">↗</text>
+  <rect width="1200" height="108" rx="12" fill="#0E0E10" stroke="#27272D" stroke-width="1"/>
+  <text x="36" y="44" fill="#E07A5F" font-size="17" class="mono" letter-spacing="1">06</text>
+  <text x="86" y="45" fill="#F7F6F2" font-size="25" class="serif">offer-lens</text>
+  <text x="1124" y="43" text-anchor="end" fill="#9292A0" font-size="15.5" class="mono" letter-spacing="1">AI AGENTS · TS</text>
+  <text x="1164" y="45" text-anchor="end" fill="#F7F6F2" font-size="22" class="sans">↗</text>
+  <text x="86" y="80" fill="#C8C8D2" font-size="19.5" class="sans">Founder-first AI agent for auditing investor term sheets with two human checkpoints.</text>
 </svg>

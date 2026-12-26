@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="100%" role="img" aria-label="Acheev — Editorial Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" role="img" aria-label="Acheev — Editorial Profile">
   <defs>
-    <clipPath id="hclip"><rect width="1200" height="356" rx="14"/></clipPath>
+    <clipPath id="hclip"><rect width="1200" height="380" rx="14"/></clipPath>
   </defs>
   <style>
     .serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
@@ -23,35 +23,35 @@
     }
   </style>
   <g clip-path="url(#hclip)">
-    <rect width="1200" height="356" fill="#0E0E10"/>
-    <text x="64" y="54" fill="#686873" font-size="14" class="mono" letter-spacing="1.8">NO. 01  /  MONOGRAPH</text>
-    <text x="1136" y="54" text-anchor="end" fill="#686873" font-size="14" class="mono" letter-spacing="1.4">CSE CORE · 2025–2029</text>
-    <line x1="64" y1="72" x2="1136" y2="72" stroke="#242429" stroke-width="1"/>
-    <text x="64" y="156" fill="#F4F3EF" font-size="62" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
-    <text x="64" y="204" fill="#A8A8B3" font-size="22" class="sans" font-weight="400">
+    <rect width="1200" height="380" fill="#0E0E10"/>
+    <text x="56" y="56" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.6">NO. 01  /  MONOGRAPH</text>
+    <text x="1144" y="56" text-anchor="end" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.4">CSE CORE · 2025–2029</text>
+    <line x1="56" y1="76" x2="1144" y2="76" stroke="#27272D" stroke-width="1"/>
+    <text x="56" y="160" fill="#F7F6F2" font-size="64" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
+    <text x="56" y="212" fill="#C8C8D2" font-size="24" class="sans" font-weight="400">
       Exploring artificial intelligence and low-level systems —
     </text>
-    <text x="64" y="236" fill="#A8A8B3" font-size="22" class="sans" font-weight="400">
+    <text x="56" y="248" fill="#C8C8D2" font-size="24" class="sans" font-weight="400">
       building thoughtful software that quietly improves people&#39;s lives.
     </text>
-    <line x1="64" y1="278" x2="730" y2="278" stroke="#242429" stroke-width="1"/>
-    <circle cx="71" cy="310" r="4" fill="#E07A5F" class="breathe"/>
-    <text x="88" y="315" fill="#F4F3EF" font-size="15.5" class="mono">Fact — I am trying.</text>
-    <text x="330" y="315" fill="#686873" font-size="15.5" class="mono">/</text>
-    <text x="354" y="315" fill="#A8A8B3" font-size="15.5" class="mono">Location — Find if you can!</text>
-    <g transform="translate(800, 102)">
-      <line x1="0" y1="104" x2="320" y2="104" stroke="#242429" stroke-width="0.8"/>
-      <line x1="160" y1="10" x2="160" y2="198" stroke="#242429" stroke-width="0.8"/>
-      <circle cx="160" cy="104" r="78" fill="none" stroke="#242429" stroke-width="0.8" stroke-dasharray="2 6"/>
-      <path d="M 32 104 C 68 18, 122 190, 160 104 C 198 18, 252 190, 288 104"
-            fill="none" stroke="#686873" stroke-width="1" class="trace2"/>
-      <path id="harmonic" d="M 24 104 C 54 24, 86 184, 118 104 C 146 38, 174 170, 204 104 C 230 56, 256 148, 284 104 C 296 86, 308 118, 320 104"
-            fill="none" stroke="#E07A5F" stroke-width="1.6" stroke-linecap="round" class="trace"/>
-      <circle r="3.4" fill="#F4F3EF">
+    <line x1="56" y1="292" x2="756" y2="292" stroke="#27272D" stroke-width="1"/>
+    <circle cx="64" cy="330" r="4.5" fill="#E07A5F" class="breathe"/>
+    <text x="82" y="336" fill="#F7F6F2" font-size="18" class="mono">Fact — I am trying.</text>
+    <text x="352" y="336" fill="#9292A0" font-size="18" class="mono">/</text>
+    <text x="378" y="336" fill="#C8C8D2" font-size="18" class="mono">Location — Find if you can!</text>
+    <g transform="translate(808, 108)">
+      <line x1="0" y1="108" x2="320" y2="108" stroke="#27272D" stroke-width="0.9"/>
+      <line x1="160" y1="12" x2="160" y2="204" stroke="#27272D" stroke-width="0.9"/>
+      <circle cx="160" cy="108" r="78" fill="none" stroke="#27272D" stroke-width="0.9" stroke-dasharray="2 6"/>
+      <path d="M 32 108 C 68 22, 122 194, 160 108 C 198 22, 252 194, 288 108"
+            fill="none" stroke="#9292A0" stroke-width="1.1" class="trace2"/>
+      <path id="harmonic" d="M 24 108 C 54 28, 86 188, 118 108 C 146 42, 174 174, 204 108 C 230 60, 256 152, 284 108 C 296 90, 308 122, 320 108"
+            fill="none" stroke="#E07A5F" stroke-width="1.8" stroke-linecap="round" class="trace"/>
+      <circle r="3.6" fill="#F7F6F2">
         <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#harmonic"/></animateMotion>
       </circle>
-      <text x="160" y="220" text-anchor="middle" fill="#686873" font-size="12.5" class="mono" letter-spacing="1.5">HARMONIC · MOTION STUDY</text>
+      <text x="160" y="232" text-anchor="middle" fill="#9292A0" font-size="14" class="mono" letter-spacing="1.4">HARMONIC · MOTION STUDY</text>
     </g>
-    <rect x="0.5" y="0.5" width="1199" height="355" rx="13.5" fill="none" stroke="#242429" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="379" rx="13.5" fill="none" stroke="#27272D" stroke-width="1"/>
   </g>
 </svg>
