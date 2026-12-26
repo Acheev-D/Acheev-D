@@ -83,9 +83,9 @@ def cleanup_old_assets(keep_names):
 
 
 def build_hero():
-    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Acheev — Editorial Profile">
+    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 356" width="100%" role="img" aria-label="Acheev — Editorial Profile">
   <defs>
-    <clipPath id="hclip"><rect width="1200" height="340" rx="14"/></clipPath>
+    <clipPath id="hclip"><rect width="1200" height="356" rx="14"/></clipPath>
   </defs>
   <style>
     .serif {{ font-family: {FONT_SERIF}; }}
@@ -108,23 +108,23 @@ def build_hero():
     }}
   </style>
   <g clip-path="url(#hclip)">
-    <rect width="1200" height="340" fill="{BG}"/>
-    <text x="64" y="54" fill="{TEXT_MUTED}" font-size="11" class="mono" letter-spacing="2">NO. 01  /  MONOGRAPH</text>
-    <text x="1136" y="54" text-anchor="end" fill="{TEXT_MUTED}" font-size="11" class="mono" letter-spacing="1.6">CSE CORE · 2025–2029</text>
-    <line x1="64" y1="70" x2="1136" y2="70" stroke="{BORDER}" stroke-width="1"/>
-    <text x="64" y="154" fill="{TEXT_MAIN}" font-size="62" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
-    <text x="64" y="198" fill="{TEXT_BODY}" font-size="18.5" class="sans" font-weight="400">
+    <rect width="1200" height="356" fill="{BG}"/>
+    <text x="64" y="54" fill="{TEXT_MUTED}" font-size="14" class="mono" letter-spacing="1.8">NO. 01  /  MONOGRAPH</text>
+    <text x="1136" y="54" text-anchor="end" fill="{TEXT_MUTED}" font-size="14" class="mono" letter-spacing="1.4">CSE CORE · 2025–2029</text>
+    <line x1="64" y1="72" x2="1136" y2="72" stroke="{BORDER}" stroke-width="1"/>
+    <text x="64" y="156" fill="{TEXT_MAIN}" font-size="62" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
+    <text x="64" y="204" fill="{TEXT_BODY}" font-size="22" class="sans" font-weight="400">
       Exploring artificial intelligence and low-level systems —
     </text>
-    <text x="64" y="226" fill="{TEXT_BODY}" font-size="18.5" class="sans" font-weight="400">
+    <text x="64" y="236" fill="{TEXT_BODY}" font-size="22" class="sans" font-weight="400">
       building thoughtful software that quietly improves people&#39;s lives.
     </text>
-    <line x1="64" y1="268" x2="710" y2="268" stroke="{BORDER}" stroke-width="1"/>
-    <circle cx="70" cy="296" r="3.5" fill="{ACCENT}" class="breathe"/>
-    <text x="86" y="300" fill="{TEXT_MAIN}" font-size="12.5" class="mono">Fact — I am trying.</text>
-    <text x="292" y="300" fill="{TEXT_MUTED}" font-size="12.5" class="mono">/</text>
-    <text x="314" y="300" fill="{TEXT_BODY}" font-size="12.5" class="mono">Location — Find if you can!</text>
-    <g transform="translate(800, 96)">
+    <line x1="64" y1="278" x2="730" y2="278" stroke="{BORDER}" stroke-width="1"/>
+    <circle cx="71" cy="310" r="4" fill="{ACCENT}" class="breathe"/>
+    <text x="88" y="315" fill="{TEXT_MAIN}" font-size="15.5" class="mono">Fact — I am trying.</text>
+    <text x="330" y="315" fill="{TEXT_MUTED}" font-size="15.5" class="mono">/</text>
+    <text x="354" y="315" fill="{TEXT_BODY}" font-size="15.5" class="mono">Location — Find if you can!</text>
+    <g transform="translate(800, 102)">
       <line x1="0" y1="104" x2="320" y2="104" stroke="{BORDER}" stroke-width="0.8"/>
       <line x1="160" y1="10" x2="160" y2="198" stroke="{BORDER}" stroke-width="0.8"/>
       <circle cx="160" cy="104" r="78" fill="none" stroke="{BORDER}" stroke-width="0.8" stroke-dasharray="2 6"/>
@@ -132,12 +132,12 @@ def build_hero():
             fill="none" stroke="{TEXT_MUTED}" stroke-width="1" class="trace2"/>
       <path id="harmonic" d="M 24 104 C 54 24, 86 184, 118 104 C 146 38, 174 170, 204 104 C 230 56, 256 148, 284 104 C 296 86, 308 118, 320 104"
             fill="none" stroke="{ACCENT}" stroke-width="1.6" stroke-linecap="round" class="trace"/>
-      <circle r="3.2" fill="{TEXT_MAIN}">
+      <circle r="3.4" fill="{TEXT_MAIN}">
         <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#harmonic"/></animateMotion>
       </circle>
-      <text x="160" y="216" text-anchor="middle" fill="{TEXT_MUTED}" font-size="9.5" class="mono" letter-spacing="1.8">HARMONIC · MOTION STUDY</text>
+      <text x="160" y="220" text-anchor="middle" fill="{TEXT_MUTED}" font-size="12.5" class="mono" letter-spacing="1.5">HARMONIC · MOTION STUDY</text>
     </g>
-    <rect x="0.5" y="0.5" width="1199" height="339" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="355" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
   </g>
 </svg>'''
     write_svg("hero.svg", svg)
@@ -145,18 +145,18 @@ def build_hero():
 
 def build_preview_cards():
     cards = [
-        ("preview-bureau99.svg", "bureau99.png", "bureau-99", "PLAY LIVE", "LAUNCH GAME ↗", "heartbeat"),
-        ("preview-responda.svg", "responda.png", "responda-demo", "LIVE DEMO", "OPEN APP ↗", "floatA"),
-        ("preview-gst.svg", "gst.png", "gst-copilot", "LIVE APP", "OPEN APP ↗", "floatB"),
+        ("preview-bureau99.svg", "bureau99.png", "bureau-99", "PLAY LIVE", "LAUNCH ↗", "heartbeat"),
+        ("preview-responda.svg", "responda.png", "responda-demo", "LIVE DEMO", "OPEN ↗", "floatA"),
+        ("preview-gst.svg", "gst.png", "gst-copilot", "LIVE APP", "OPEN ↗", "floatB"),
     ]
     for out_name, png_name, title, badge, cta, anim in cards:
         png_path = os.path.join(PREVIEWS_DIR, png_name)
         if os.path.isfile(png_path) and os.path.getsize(png_path) > 1000:
             with open(png_path, "rb") as f:
                 b64 = base64.b64encode(f.read()).decode("ascii")
-            screen_el = f'<image href="data:image/png;base64,{b64}" x="18" y="48" width="352" height="202" preserveAspectRatio="xMidYMid slice" clip-path="url(#sc)"/>'
+            screen_el = f'<image href="data:image/png;base64,{b64}" x="18" y="50" width="352" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#sc)"/>'
         else:
-            screen_el = f'<text x="194" y="154" text-anchor="middle" fill="{TEXT_MUTED}" font-size="12" class="mono">LIVE PREVIEW · {html.escape(title)}</text>'
+            screen_el = f'<text x="194" y="156" text-anchor="middle" fill="{TEXT_MUTED}" font-size="14" class="mono">LIVE PREVIEW · {html.escape(title)}</text>'
 
         if anim == "heartbeat":
             anim_css = """
@@ -186,10 +186,10 @@ def build_preview_cards():
     @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }"""
             dot_color = ACCENT_SOFT
 
-        svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 388 308" width="100%" role="img" aria-label="{html.escape(title)} live preview">
+        svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 388 312" width="100%" role="img" aria-label="{html.escape(title)} live preview">
   <defs>
-    <clipPath id="sc"><rect x="18" y="48" width="352" height="202" rx="8"/></clipPath>
-    <clipPath id="cc"><rect x="6" y="10" width="376" height="288" rx="14"/></clipPath>
+    <clipPath id="sc"><rect x="18" y="50" width="352" height="200" rx="8"/></clipPath>
+    <clipPath id="cc"><rect x="6" y="10" width="376" height="292" rx="14"/></clipPath>
   </defs>
   <style>
     .serif {{ font-family: {FONT_SERIF}; }}
@@ -198,59 +198,59 @@ def build_preview_cards():
   </style>
   <g class="motion">
     <g clip-path="url(#cc)">
-      <rect x="6" y="10" width="376" height="288" rx="14" fill="{SURFACE}"/>
-      <circle cx="24" cy="29" r="3" fill="#3F3F46"/>
-      <circle cx="36" cy="29" r="3" fill="#3F3F46"/>
-      <circle cx="48" cy="29" r="3" fill="#3F3F46"/>
-      <circle cx="288" cy="29" r="3.2" fill="{dot_color}" class="dotBeat"/>
-      <text x="298" y="33" fill="{dot_color}" font-size="9.5" class="mono" letter-spacing="1.2">{badge}</text>
-      <rect x="18" y="48" width="352" height="202" rx="8" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
+      <rect x="6" y="10" width="376" height="292" rx="14" fill="{SURFACE}"/>
+      <circle cx="24" cy="30" r="3.2" fill="#3F3F46"/>
+      <circle cx="37" cy="30" r="3.2" fill="#3F3F46"/>
+      <circle cx="50" cy="30" r="3.2" fill="#3F3F46"/>
+      <circle cx="264" cy="30" r="3.6" fill="{dot_color}" class="dotBeat"/>
+      <text x="275" y="34" fill="{dot_color}" font-size="12.5" class="mono" letter-spacing="1">{badge}</text>
+      <rect x="18" y="50" width="352" height="200" rx="8" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
       {screen_el}
-      <text x="20" y="279" fill="{TEXT_MAIN}" font-size="17" class="serif">{html.escape(title)}</text>
-      <text x="368" y="279" text-anchor="end" fill="{TEXT_BODY}" font-size="10.5" class="mono" letter-spacing="1">{cta}</text>
+      <text x="20" y="282" fill="{TEXT_MAIN}" font-size="20" class="serif">{html.escape(title)}</text>
+      <text x="368" y="282" text-anchor="end" fill="{TEXT_BODY}" font-size="13" class="mono" letter-spacing="0.8">{cta}</text>
     </g>
-    <rect x="6.5" y="10.5" width="375" height="287" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
+    <rect x="6.5" y="10.5" width="375" height="291" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
   </g>
 </svg>'''
         write_svg(out_name, svg)
 
 
 def build_manifesto():
-    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 246" width="100%" role="img" aria-label="Focus and Philosophy">
-  <defs><clipPath id="mclip"><rect width="1200" height="246" rx="14"/></clipPath></defs>
+    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Focus and Philosophy">
+  <defs><clipPath id="mclip"><rect width="1200" height="280" rx="14"/></clipPath></defs>
   <style>
     .serif {{ font-family: {FONT_SERIF}; }}
     .sans {{ font-family: {FONT_SANS}; }}
     .mono {{ font-family: {FONT_MONO}; }}
   </style>
   <g clip-path="url(#mclip)">
-    <rect width="1200" height="246" fill="{SURFACE}"/>
-    <text x="64" y="44" fill="{TEXT_MUTED}" font-size="11" class="mono" letter-spacing="2">NO. 02  /  WHAT I THINK ABOUT</text>
-    <line x1="64" y1="60" x2="1136" y2="60" stroke="{BORDER}" stroke-width="1"/>
-    <g transform="translate(64, 96)">
-      <text x="0" y="0" fill="{ACCENT}" font-size="11" class="mono" letter-spacing="1.5">01  SYSTEMS</text>
-      <text x="0" y="34" fill="{TEXT_MAIN}" font-size="21" class="serif">Zero-bloat craft</text>
-      <text x="0" y="66" fill="{TEXT_BODY}" font-size="14" class="sans">Writing close to the metal in</text>
-      <text x="0" y="88" fill="{TEXT_BODY}" font-size="14" class="sans">WebAssembly and Python — favoring</text>
-      <text x="0" y="110" fill="{TEXT_BODY}" font-size="14" class="sans">clarity and speed over heavy stacks.</text>
+    <rect width="1200" height="280" fill="{SURFACE}"/>
+    <text x="64" y="46" fill="{TEXT_MUTED}" font-size="14" class="mono" letter-spacing="1.8">NO. 02  /  WHAT I THINK ABOUT</text>
+    <line x1="64" y1="64" x2="1136" y2="64" stroke="{BORDER}" stroke-width="1"/>
+    <g transform="translate(64, 102)">
+      <text x="0" y="0" fill="{ACCENT}" font-size="14" class="mono" letter-spacing="1.4">01  SYSTEMS</text>
+      <text x="0" y="38" fill="{TEXT_MAIN}" font-size="23" class="serif">Zero-bloat craft</text>
+      <text x="0" y="74" fill="{TEXT_BODY}" font-size="17" class="sans">Writing close to the metal in</text>
+      <text x="0" y="100" fill="{TEXT_BODY}" font-size="17" class="sans">WebAssembly &amp; Python — favoring</text>
+      <text x="0" y="126" fill="{TEXT_BODY}" font-size="17" class="sans">clarity and speed over bloat.</text>
     </g>
-    <line x1="416" y1="84" x2="416" y2="212" stroke="{BORDER}" stroke-width="1"/>
-    <g transform="translate(448, 96)">
-      <text x="0" y="0" fill="{ACCENT_SOFT}" font-size="11" class="mono" letter-spacing="1.5">02  APPLIED AI</text>
-      <text x="0" y="34" fill="{TEXT_MAIN}" font-size="21" class="serif">Agents with restraint</text>
-      <text x="0" y="66" fill="{TEXT_BODY}" font-size="14" class="sans">Pairing deterministic rules with</text>
-      <text x="0" y="88" fill="{TEXT_BODY}" font-size="14" class="sans">human checkpoints so AI workflows</text>
-      <text x="0" y="110" fill="{TEXT_BODY}" font-size="14" class="sans">stay transparent and trustworthy.</text>
+    <line x1="416" y1="88" x2="416" y2="244" stroke="{BORDER}" stroke-width="1"/>
+    <g transform="translate(448, 102)">
+      <text x="0" y="0" fill="{ACCENT_SOFT}" font-size="14" class="mono" letter-spacing="1.4">02  APPLIED AI</text>
+      <text x="0" y="38" fill="{TEXT_MAIN}" font-size="23" class="serif">Agents with restraint</text>
+      <text x="0" y="74" fill="{TEXT_BODY}" font-size="17" class="sans">Pairing deterministic rules with</text>
+      <text x="0" y="100" fill="{TEXT_BODY}" font-size="17" class="sans">human checkpoints so AI stays</text>
+      <text x="0" y="126" fill="{TEXT_BODY}" font-size="17" class="sans">transparent and trustworthy.</text>
     </g>
-    <line x1="784" y1="84" x2="784" y2="212" stroke="{BORDER}" stroke-width="1"/>
-    <g transform="translate(816, 96)">
-      <text x="0" y="0" fill="{TEXT_BODY}" font-size="11" class="mono" letter-spacing="1.5">03  PURPOSE</text>
-      <text x="0" y="34" fill="{TEXT_MAIN}" font-size="21" class="serif">Built for real life</text>
-      <text x="0" y="66" fill="{TEXT_BODY}" font-size="14" class="sans">From local medicine access to</text>
-      <text x="0" y="88" fill="{TEXT_BODY}" font-size="14" class="sans">energy dispatch — technology only</text>
-      <text x="0" y="110" fill="{TEXT_BODY}" font-size="14" class="sans">matters when it helps real people.</text>
+    <line x1="784" y1="88" x2="784" y2="244" stroke="{BORDER}" stroke-width="1"/>
+    <g transform="translate(816, 102)">
+      <text x="0" y="0" fill="{TEXT_BODY}" font-size="14" class="mono" letter-spacing="1.4">03  PURPOSE</text>
+      <text x="0" y="38" fill="{TEXT_MAIN}" font-size="23" class="serif">Built for real life</text>
+      <text x="0" y="74" fill="{TEXT_BODY}" font-size="17" class="sans">From local medicine access to</text>
+      <text x="0" y="100" fill="{TEXT_BODY}" font-size="17" class="sans">energy grids — technology only</text>
+      <text x="0" y="126" fill="{TEXT_BODY}" font-size="17" class="sans">matters when it helps people.</text>
     </g>
-    <rect x="0.5" y="0.5" width="1199" height="245" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" fill="none" stroke="{BORDER}" stroke-width="1"/>
   </g>
 </svg>'''
     write_svg("manifesto.svg", svg)
@@ -259,25 +259,25 @@ def build_manifesto():
 def build_work_rows():
     rows = [
         ("work-01.svg", "01", "responda-demo", "AI-assisted healthcare coordination MVP with FastAPI, DenseNet-121, and React.", "FASTAPI · REACT"),
-        ("work-02.svg", "02", "bureau-99", "Interactive browser game built in HTML/JS and deployed live on Vercel.", "HTML · GAME · LIVE"),
-        ("work-03.svg", "03", "wasm-vector-lite", "Zero-dependency WebAssembly vector database with 1-bit binary quantization for browser RAG.", "WASM · JS"),
-        ("work-04.svg", "04", "kinetix-ui", "95-byte gzipped WebAssembly spring physics engine compiled from a custom DSL.", "WASM · PHYSICS"),
-        ("work-05.svg", "05", "MedFinder", "Real-time last-mile medicine availability network with 60-second pharmacy verification.", "TS · REACT"),
-        ("work-06.svg", "06", "offer-lens", "Founder-first AI agent for auditing investor term sheets with two human checkpoints.", "AI AGENTS · TS"),
+        ("work-02.svg", "02", "bureau-99", "Interactive 3D browser game built in HTML/JS and deployed live on Vercel.", "HTML · GAME"),
+        ("work-03.svg", "03", "wasm-vector-lite", "Zero-dependency Wasm vector DB with 1-bit binary quantization for browser RAG.", "WASM · JS"),
+        ("work-04.svg", "04", "kinetix-ui", "95-byte gzipped WebAssembly spring physics engine from a custom DSL.", "WASM · PHYSICS"),
+        ("work-05.svg", "05", "MedFinder", "Real-time last-mile medicine availability network with 60s pharmacy checks.", "TS · REACT"),
+        ("work-06.svg", "06", "offer-lens", "Founder-first AI agent for auditing investor term sheets with 2 checkpoints.", "AI AGENTS · TS"),
     ]
     for fn, num, title, desc, meta in rows:
-        svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 76" width="100%" role="img" aria-label="{title}">
+        svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 90" width="100%" role="img" aria-label="{title}">
   <style>
     .serif {{ font-family: {FONT_SERIF}; }}
     .sans {{ font-family: {FONT_SANS}; }}
     .mono {{ font-family: {FONT_MONO}; }}
   </style>
-  <rect width="1200" height="76" rx="10" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
-  <text x="36" y="43" fill="{ACCENT}" font-size="12" class="mono" letter-spacing="1">{num}</text>
-  <text x="86" y="44" fill="{TEXT_MAIN}" font-size="20" class="serif">{title}</text>
-  <text x="318" y="43" fill="{TEXT_BODY}" font-size="14" class="sans">{desc}</text>
-  <text x="1118" y="42" text-anchor="end" fill="{TEXT_MUTED}" font-size="11" class="mono" letter-spacing="1.2">{meta}</text>
-  <text x="1156" y="43" text-anchor="end" fill="{TEXT_MAIN}" font-size="16" class="sans">↗</text>
+  <rect width="1200" height="90" rx="10" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
+  <text x="34" y="51" fill="{ACCENT}" font-size="15" class="mono" letter-spacing="1">{num}</text>
+  <text x="82" y="52" fill="{TEXT_MAIN}" font-size="22" class="serif">{title}</text>
+  <text x="304" y="51" fill="{TEXT_BODY}" font-size="16.5" class="sans">{desc}</text>
+  <text x="1126" y="50" text-anchor="end" fill="{TEXT_MUTED}" font-size="13.5" class="mono" letter-spacing="1">{meta}</text>
+  <text x="1164" y="52" text-anchor="end" fill="{TEXT_MAIN}" font-size="19" class="sans">↗</text>
 </svg>'''
         write_svg(fn, svg)
 
@@ -292,32 +292,32 @@ def build_telemetry(m):
         if idx == len(m["lang_shares"]) - 1:
             w = max(20, (bar_x + bar_w) - cur_x)
         color = LANG_PALETTE[idx % len(LANG_PALETTE)]
-        segments.append(f'<rect x="{cur_x}" y="110" width="{max(4, w - 3)}" height="5" rx="2.5" fill="{color}"/>')
-        lx = 64 + idx * 175
+        segments.append(f'<rect x="{cur_x}" y="122" width="{max(4, w - 3)}" height="6" rx="3" fill="{color}"/>')
+        lx = 64 + idx * 205
         legend.append(
-            f'<circle cx="{lx + 4}" cy="136" r="3" fill="{color}"/>'
-            f'<text x="{lx + 15}" y="140" fill="{TEXT_BODY}" font-size="11.5" class="mono">{safe_lang} {pct}%</text>'
+            f'<circle cx="{lx + 5}" cy="152" r="4" fill="{color}"/>'
+            f'<text x="{lx + 18}" y="157" fill="{TEXT_BODY}" font-size="14.5" class="mono">{safe_lang} {pct}%</text>'
         )
         cur_x += w
 
     safe_repo = html.escape(str(m["latest_repo"]), quote=True)
     safe_date = html.escape(str(m["updated_utc"]), quote=True)
 
-    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 166" width="100%" role="img" aria-label="Live Activity Pulse">
+    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 184" width="100%" role="img" aria-label="Live Activity Pulse">
   <style>
     .mono {{ font-family: {FONT_MONO}; }}
     .breathe {{ animation: p 3.4s ease-in-out infinite; }}
     @keyframes p {{ 0%, 100% {{ opacity: 0.95; }} 50% {{ opacity: 0.25; }} }}
   </style>
-  <rect width="1200" height="166" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1"/>
-  <circle cx="68" cy="36" r="3.5" fill="{ACCENT}" class="breathe"/>
-  <text x="82" y="40" fill="{TEXT_MUTED}" font-size="11" class="mono" letter-spacing="2">NO. 03  /  LIVE PULSE</text>
-  <text x="1136" y="40" text-anchor="end" fill="{TEXT_MUTED}" font-size="11" class="mono">SYNCED {safe_date}</text>
-  <line x1="64" y1="54" x2="1136" y2="54" stroke="{BORDER}" stroke-width="1"/>
-  <text x="64" y="88" fill="{TEXT_MAIN}" font-size="15" class="mono">{m["public_repos"]} <tspan fill="{TEXT_MUTED}" font-size="12">REPOS</tspan></text>
-  <text x="210" y="88" fill="{TEXT_MAIN}" font-size="15" class="mono">{m["total_stars"]} <tspan fill="{TEXT_MUTED}" font-size="12">STARS</tspan></text>
-  <text x="346" y="88" fill="{TEXT_MAIN}" font-size="15" class="mono">{m["followers"]} <tspan fill="{TEXT_MUTED}" font-size="12">FOLLOWERS</tspan></text>
-  <text x="1136" y="88" text-anchor="end" fill="{TEXT_MUTED}" font-size="12" class="mono">LATEST WORK  <tspan fill="{TEXT_MAIN}" font-size="14">{safe_repo}</tspan></text>
+  <rect width="1200" height="184" rx="14" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1"/>
+  <circle cx="69" cy="40" r="4" fill="{ACCENT}" class="breathe"/>
+  <text x="86" y="45" fill="{TEXT_MUTED}" font-size="14" class="mono" letter-spacing="1.8">NO. 03  /  LIVE PULSE</text>
+  <text x="1136" y="45" text-anchor="end" fill="{TEXT_MUTED}" font-size="14" class="mono">SYNCED {safe_date}</text>
+  <line x1="64" y1="62" x2="1136" y2="62" stroke="{BORDER}" stroke-width="1"/>
+  <text x="64" y="98" fill="{TEXT_MAIN}" font-size="19" class="mono">{m["public_repos"]} <tspan fill="{TEXT_MUTED}" font-size="14.5">REPOS</tspan></text>
+  <text x="235" y="98" fill="{TEXT_MAIN}" font-size="19" class="mono">{m["total_stars"]} <tspan fill="{TEXT_MUTED}" font-size="14.5">STARS</tspan></text>
+  <text x="395" y="98" fill="{TEXT_MAIN}" font-size="19" class="mono">{m["followers"]} <tspan fill="{TEXT_MUTED}" font-size="14.5">FOLLOWERS</tspan></text>
+  <text x="1136" y="98" text-anchor="end" fill="{TEXT_MUTED}" font-size="14.5" class="mono">LATEST WORK  <tspan fill="{TEXT_MAIN}" font-size="17">{safe_repo}</tspan></text>
   {"".join(segments)}
   {"".join(legend)}
 </svg>'''
@@ -325,11 +325,11 @@ def build_telemetry(m):
 
 
 def build_footer():
-    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 64" width="100%" role="img" aria-label="Connect with Acheev">
+    svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 72" width="100%" role="img" aria-label="Connect with Acheev">
   <style>.mono {{ font-family: {FONT_MONO}; }}</style>
-  <rect width="1200" height="64" rx="12" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
-  <text x="64" y="37" fill="{TEXT_MUTED}" font-size="11.5" class="mono" letter-spacing="1.4">X / TWITTER — @ACHEEV_D</text>
-  <text x="1136" y="37" text-anchor="end" fill="{TEXT_BODY}" font-size="11.5" class="mono" letter-spacing="1.4">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
+  <rect width="1200" height="72" rx="12" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
+  <text x="64" y="42" fill="{TEXT_MUTED}" font-size="14.5" class="mono" letter-spacing="1.2">X / TWITTER — @ACHEEV_D</text>
+  <text x="1136" y="42" text-anchor="end" fill="{TEXT_BODY}" font-size="14.5" class="mono" letter-spacing="1.2">HANDCRAFTED SVG · NO THIRD-PARTY WIDGETS ↗</text>
 </svg>'''
     write_svg("footer.svg", svg)
 
