@@ -24,7 +24,7 @@
   </style>
   <g clip-path="url(#hclip)">
     <rect width="1200" height="380" fill="#0E0E10"/>
-    <text x="56" y="56" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.6">NO. 01  /  MONOGRAPH</text>
+    <text x="56" y="56" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.6">PROFILE</text>
     <text x="1144" y="56" text-anchor="end" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.4">CSE CORE · 2025–2029</text>
     <line x1="56" y1="76" x2="1144" y2="76" stroke="#27272D" stroke-width="1"/>
     <text x="56" y="160" fill="#F7F6F2" font-size="64" class="serif" font-weight="400" letter-spacing="-0.8">Acheev</text>
@@ -50,7 +50,6 @@
       <circle r="3.6" fill="#F7F6F2">
         <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#harmonic"/></animateMotion>
       </circle>
-      <text x="160" y="232" text-anchor="middle" fill="#9292A0" font-size="14" class="mono" letter-spacing="1.4">HARMONIC · MOTION STUDY</text>
     </g>
     <rect x="0.5" y="0.5" width="1199" height="379" rx="13.5" fill="none" stroke="#27272D" stroke-width="1"/>
   </g>

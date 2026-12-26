@@ -6,7 +6,7 @@
   </style>
   <rect width="1200" height="206" rx="14" fill="#141417" stroke="#27272D" stroke-width="1"/>
   <circle cx="62" cy="42" r="4.5" fill="#E07A5F" class="breathe"/>
-  <text x="80" y="48" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.6">NO. 03  /  LIVE PULSE</text>
+  <text x="80" y="48" fill="#9292A0" font-size="16" class="mono" letter-spacing="1.6">GITHUB ACTIVITY</text>
   <text x="1144" y="48" text-anchor="end" fill="#9292A0" font-size="16" class="mono">SYNCED Dec 26, 2026</text>
   <line x1="56" y1="68" x2="1144" y2="68" stroke="#27272D" stroke-width="1"/>
   <text x="56" y="108" fill="#F7F6F2" font-size="22" class="mono">17 <tspan fill="#9292A0" font-size="16.5">REPOS</tspan></text>

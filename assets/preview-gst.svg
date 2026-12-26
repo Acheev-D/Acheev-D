@@ -7,9 +7,9 @@
     .serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
     .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
     
-    .motion { animation: floatB 6.2s ease-in-out infinite 0.9s; }
-    .dotBeat { animation: dotPulse 4s ease-in-out infinite; }
-    @keyframes floatB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    .motion { animation: cardFloat 5.6s ease-in-out infinite 1.4s; }
+    .dotBeat { animation: dotPulse 3.6s ease-in-out infinite 1.4s; }
+    @keyframes cardFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
     @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
   </style>
   <g class="motion">
