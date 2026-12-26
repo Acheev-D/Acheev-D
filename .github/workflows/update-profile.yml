@@ -26,9 +26,9 @@ jobs:
         run: |
           mkdir -p /tmp/previews
           curl -sL --max-time 25 https://responda-demo.onrender.com -o /dev/null || true
-          google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-webgl --enable-unsafe-swiftshader --ignore-gpu-blocklist --hide-scrollbars --window-size=800,500 --virtual-time-budget=8000 --screenshot=/tmp/previews/bureau99.png https://bureau-99.vercel.app || true
-          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=8000 --screenshot=/tmp/previews/responda.png https://responda-demo.onrender.com || true
-          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=6000 --screenshot=/tmp/previews/gst.png https://gst-copilot-pearl.vercel.app || true
+          timeout 20s google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-webgl --enable-unsafe-swiftshader --ignore-gpu-blocklist --hide-scrollbars --window-size=800,500 --virtual-time-budget=8000 --screenshot=/tmp/previews/bureau99.png https://bureau-99.vercel.app || true
+          timeout 20s google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=8000 --screenshot=/tmp/previews/responda.png https://responda-demo.onrender.com || true
+          timeout 20s google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=800,500 --virtual-time-budget=6000 --screenshot=/tmp/previews/gst.png https://gst-copilot-pearl.vercel.app || true
       - name: Generate bespoke animated SVGs & live telemetry
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
