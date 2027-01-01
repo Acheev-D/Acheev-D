@@ -25,6 +25,7 @@
   <a href="https://github.com/Acheev-D/kinetix-ui"><img src="./assets/work-04.svg?v=6" width="100%" alt="kinetix-ui" /></a>
   <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/work-05.svg?v=6" width="100%" alt="MedFinder" /></a>
   <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/work-06.svg?v=6" width="100%" alt="offer-lens" /></a>
+<a href="https://risecareer.vercel.app/"><img src="./assets/work-07.svg?v=7" width="100%" alt="RiseCareer" /></a>
 </div>
 
 <br/>
