@@ -248,7 +248,7 @@ def build_work_rows():
         ("work-05.svg", "05", "MedFinder", "Real-time last-mile medicine availability network with 60-second local pharmacy verification.", "TS · REACT"),
         ("work-06.svg", "06", "offer-lens", "Founder-first AI agent for auditing investor term sheets with two human checkpoints.", "AI AGENTS · TS"),
         ("work-07.svg", "07", "RiseCareer", "Interactive India career, degree, and entrance exam path planner with live eligibility checks and reverse roadmaps.", "HTML · JS · LIVE"),
-        ("work-08.svg", "08", "safesight-ai", "In-browser workplace PPE & danger-zone monitor running YOLO26 via ONNX Runtime WebGPU/WASM.", "YOLO · ONNX · TS"),
+        ("work-08.svg", "08", "safesight-ai", "In-browser workplace PPE and danger-zone monitor running YOLO26 via ONNX Runtime WebGPU/WASM.", "YOLO · ONNX · TS"),
     ]
     for fn, num, title, desc, meta in rows:
         svg = f'''<svg xmlns="{SVG_NS}" viewBox="0 0 1200 108" width="100%" role="img" aria-label="{title}">
