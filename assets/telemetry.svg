@@ -11,7 +11,7 @@
   <line x1="56" y1="68" x2="1144" y2="68" stroke="#27272D" stroke-width="1"/>
   <text x="56" y="108" fill="#F7F6F2" font-size="22" class="mono">17 <tspan fill="#9292A0" font-size="16.5">REPOS</tspan></text>
   <text x="240" y="108" fill="#F7F6F2" font-size="22" class="mono">4 <tspan fill="#9292A0" font-size="16.5">STARS</tspan></text>
-  <text x="412" y="108" fill="#F7F6F2" font-size="22" class="mono">0 <tspan fill="#9292A0" font-size="16.5">FOLLOWERS</tspan></text>
+  <text x="412" y="108" fill="#F7F6F2" font-size="22" class="mono">1 <tspan fill="#9292A0" font-size="16.5">FOLLOWERS</tspan></text>
   <text x="1144" y="108" text-anchor="end" fill="#9292A0" font-size="16.5" class="mono">LATEST WORK  <tspan fill="#F7F6F2" font-size="19.5">offer-lens</tspan></text>
   <rect x="56" y="134" width="432" height="8" rx="4" fill="#E07A5F"/><rect x="491" y="134" width="214" height="8" rx="4" fill="#D4A373"/><rect x="708" y="134" width="214" height="8" rx="4" fill="#C8C8D2"/><rect x="925" y="134" width="216" height="8" rx="4" fill="#71717A"/>
   <circle cx="62" cy="170" r="4.5" fill="#E07A5F"/><text x="76" y="176" fill="#C8C8D2" font-size="17" class="mono">Python 40%</text><circle cx="302" cy="170" r="4.5" fill="#D4A373"/><text x="316" y="176" fill="#C8C8D2" font-size="17" class="mono">TypeScript 20%</text><circle cx="542" cy="170" r="4.5" fill="#C8C8D2"/><text x="556" y="176" fill="#C8C8D2" font-size="17" class="mono">JavaScript 20%</text><circle cx="782" cy="170" r="4.5" fill="#71717A"/><text x="796" y="176" fill="#C8C8D2" font-size="17" class="mono">HTML 20%</text>
