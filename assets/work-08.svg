@@ -9,5 +9,5 @@
   <text x="86" y="45" fill="#F7F6F2" font-size="25" class="serif">safesight-ai</text>
   <text x="1124" y="43" text-anchor="end" fill="#9292A0" font-size="15.5" class="mono" letter-spacing="1">YOLO · ONNX · TS</text>
   <text x="1164" y="45" text-anchor="end" fill="#F7F6F2" font-size="22" class="sans">↗</text>
-  <text x="86" y="80" fill="#C8C8D2" font-size="19.5" class="sans">In-browser workplace PPE & danger-zone monitor running YOLO26 via ONNX Runtime WebGPU/WASM.</text>
+  <text x="86" y="80" fill="#C8C8D2" font-size="19.5" class="sans">In-browser workplace PPE and danger-zone monitor running YOLO26 via ONNX Runtime WebGPU/WASM.</text>
 </svg>
