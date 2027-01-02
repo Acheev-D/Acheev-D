@@ -26,6 +26,7 @@
   <a href="https://github.com/Acheev-D/MedFinder"><img src="./assets/work-05.svg?v=6" width="100%" alt="MedFinder" /></a>
   <a href="https://github.com/Acheev-D/offer-lens"><img src="./assets/work-06.svg?v=6" width="100%" alt="offer-lens" /></a>
 <a href="https://risecareer.vercel.app/"><img src="./assets/work-07.svg?v=7" width="100%" alt="RiseCareer" /></a>
+  <a href="https://github.com/Shaswat1110/safesight-ai"><img src="./assets/work-08.svg?v=8" width="100%" alt="safesight-ai" /></a>
 </div>
 
 <br/>
